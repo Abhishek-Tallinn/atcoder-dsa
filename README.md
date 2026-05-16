@@ -1,2 +1,2 @@
 # atcoder-dsa
-Solution to dsa problems in contests on ATCODER platform
+Solution to DSA problems in contests on ATCODER platform
